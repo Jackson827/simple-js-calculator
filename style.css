@@ -1,51 +1,73 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
 body {
-  font-family: Arial, sans-serif;
-  background: linear-gradient(135deg, #4facfe, #00f2fe);
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  height: 100vh;
-  margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #000;
 }
 
-.container {
-  background: white;
-  padding: 20px;
-  border-radius: 12px;
-  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
-  width: 300px;
-  text-align: center;
+/* Calculator body */
+.calculator {
+    width: 320px;
+    background: #000;
+    padding: 20px;
 }
 
-input, button {
-  width: 90%;
-  padding: 10px;
-  margin: 10px 0;
-  border-radius: 8px;
-  text-align: center;
-  font-size: 20px;
-}
-
-label{
-    font-size: 20px;
-}
-
-select {
-    width: 50%;
-    padding: 5px;
-    text-align: center;
-    background-color: #007bff;
-    border-radius: 8px;
+/* Display */
+.display {
     color: white;
-    font-size: 20px;
+    font-size: 60px;
+    text-align: right;
+    padding: 20px 10px;
+    min-height: 80px;
+    overflow-x: auto;
 }
 
-button {
-  background: #4facfe;
-  color: white;
-  cursor: pointer;
+/* Buttons grid */
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
 }
 
-button:hover {
-  background: #007bff;
+/* Base button */
+.btn {
+    height: 65px;
+    font-size: 22px;
+    border: none;
+    border-radius: 50%;
+    cursor: pointer;
+    background: #333;
+    color: white;
+    transition: 0.2s;
+}
+
+.btn:active {
+    transform: scale(0.95);
+}
+
+/* Gray buttons */
+.gray {
+    background: #a5a5a5;
+    color: black;
+}
+
+/* Orange operator buttons */
+.orange {
+    background: #ff9500;
+}
+
+/* Zero button (wide like iPhone) */
+.zero {
+    grid-column: span 2;
+    border-radius: 40px;
+    text-align: left;
+    padding-left: 25px;
 }
