@@ -3,27 +3,38 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>simple calculator</title>
+    <title>Simple Calculator</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
+
     <div class="container">
-        <h1>Simple calculator</h1>
-        <label for="num1">Enter first number: </label>
-        <input type="number" id="num1">
-        <br>
-        <label for="num2">Enter second number: </label>
-        <input type="number" id="num2">
-        <br>
-        <select name="operator" id="operator" title="operator">
-            <option value="add">Add</option>
-            <option value="subtract">Subtract</option>
-            <option value="multiply">Multiply</option>
-            <option value="divide">Divide</option>
-        </select>
-        <br>
+        <h1>Simple Calculator</h1>
+
+        <div>
+            <label for="num1">First number</label>
+            <input type="number" id="num1" placeholder="Enter first number">
+        </div>
+
+        <div>
+            <label for="num2">Second number</label>
+            <input type="number" id="num2" placeholder="Enter second number">
+        </div>
+
+        <div>
+            <select id="operator" name="operator" title="operator">
+                <option value="add">Add (+)</option>
+                <option value="subtract">Subtract (-)</option>
+                <option value="multiply">Multiply (×)</option>
+                <option value="divide">Divide (÷)</option>
+            </select>
+        </div>
+
         <button type="button" id="calculate">Calculate</button>
-        <h2 id="result"></h2>
+
+        <h2 id="result">Result: 0</h2>
     </div>
+
+    <script src="script.js"></script>
 </body>
 </html>
